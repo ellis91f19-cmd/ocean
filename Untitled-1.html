@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secreto de la Luna - Estilo NASA</title>
+<style>
+:root{
+--oro:#FFD700;--oro2:#FFF4A3;--gris:#D9D9D9;--bg:#07090f;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Segoe UI,sans-serif}
+body{background:var(--bg);color:white;overflow:hidden}
+.stars{position:fixed;inset:0;background:
+radial-gradient(2px 2px at 20% 30%,#fff,transparent),
+radial-gradient(2px 2px at 70% 20%,#fff,transparent),
+radial-gradient(2px 2px at 50% 70%,#fff,transparent),
+radial-gradient(3px 3px at 80% 60%,#fff,transparent),
+#07090f;animation:move 40s linear infinite;z-index:-1}
+@keyframes move{to{transform:translateY(-200px)}}
+header{padding:15px;background:rgba(0,0,0,.5);display:flex;justify-content:space-between;align-items:center}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+button{background:#111;border:1px solid var(--oro);color:var(--oro);padding:8px 12px;border-radius:20px;cursor:pointer}
+button:hover{background:var(--oro);color:#000}
+.section{display:none;height:calc(100vh - 80px);overflow:auto;padding:30px}
+.active{display:block}
+h1,h2{color:var(--oro)}
+.hero{text-align:center}
+.luna{width:220px;height:220px;margin:20px auto;border-radius:50%;
+background:radial-gradient(circle at 30% 30%,#fff,#ddd,#888);
+box-shadow:0 0 50px #fff,0 0 80px rgba(255,215,0,.4);
+animation:spin 20s linear infinite}
+@keyframes spin{to{transform:rotateY(360deg)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:20px}
+.card{background:rgba(255,255,255,.06);padding:15px;border:1px solid rgba(255,215,0,.4);border-radius:16px}
+.timeline div{margin:10px 0;padding:10px;border-left:3px solid var(--oro)}
+#clock{color:var(--gris)}
+audio{width:100%;max-width:350px}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<header>
+<h2>🌕 El Secreto de la Luna</h2>
+<div id="clock"></div>
+<nav>
+<button onclick="show('inicio')">Inicio</button>
+<button onclick="show('origen')">Origen</button>
+<button onclick="show('carac')">Características</button>
+<button onclick="show('fases')">Fases</button>
+<button onclick="show('eclipses')">Eclipses</button>
+<button onclick="show('exploracion')">Exploración</button>
+<button onclick="show('misterios')">Misterios</button>
+<button onclick="show('influencia')">Influencia</button>
+<button onclick="show('curiosidades')">Curiosidades</button>
+<button onclick="show('futuro')">Futuro</button>
+</nav>
+</header>
+
+<section id="inicio" class="section active">
+<div class="hero">
+<div class="luna"></div>
+<h1>EL SECRETO DE LA LUNA</h1>
+<p>Portal científico inspirado en NASA con información ampliada, efectos visuales y navegación por pestañas.</p>
+<div class="cards">
+<div class="card"><b>384,400 km</b><br>Distancia media.</div>
+<div class="card"><b>4.5 mil millones</b><br>Años de antigüedad.</div>
+<div class="card"><b>1.62 m/s²</b><br>Gravedad lunar.</div>
+<div class="card"><b>3,474 km</b><br>Diámetro.</div>
+</div>
+</section>
+
+<section id="origen" class="section"><h2>Origen</h2><p>La Luna nació hace aproximadamente 4,500 millones de años, poco después de la formación del Sistema Solar. La teoría científica más aceptada actualmente es la Hipótesis del Gran Impacto.
+
+Según esta teoría, la Tierra primitiva fue golpeada por un protoplaneta llamado Theia, cuyo tamaño era similar al de Marte. El impacto fue tan violento que expulsó enormes cantidades de roca fundida al espacio. Con el paso de millones de años, esos fragmentos comenzaron a unirse por efecto de la gravedad, formando una esfera cada vez más grande: la Luna.
+
+Este evento cambió completamente la historia de la Tierra. La colisión inclinó el eje terrestre, aceleró la rotación del planeta y ayudó a estabilizar el clima global.
+
+Evidencias de esta teoría
+Las rocas lunares tienen una composición química muy parecida a las terrestres.
+La Luna posee un núcleo relativamente pequeño.
+Los modelos computacionales modernos reproducen la formación lunar mediante un gran impacto.
+Teorías alternativas
+
+Antes de aceptar la teoría del Gran Impacto, se propusieron otras hipótesis:
+
+Teoría de la Captura
+La Luna se habría formado en otro lugar del Sistema Solar y posteriormente fue atrapada por la gravedad terrestre.
+
+Teoría de la Fisión
+La Luna habría surgido de material desprendido de la Tierra cuando esta giraba extremadamente rápido.
+
+Teoría de la Coformación
+La Tierra y la Luna se habrían formado simultáneamente a partir de la misma nube de gas y polvo.
+
+Sin embargo, ninguna explica tan bien las observaciones actuales como la Hipótesis del Gran Impacto.</p></section>
+
+<section id="carac" class="section"><h2>Características Físicas</h2><p>La Luna es el quinto satélite más grande del Sistema Solar y el único satélite natural de la Tierra.
+
+Datos generales
+Edad: 4,500 millones de años.
+Diámetro: 3,474 km.
+Circunferencia: 10,921 km.
+Masa: 7.35 × 10²² kg.
+Distancia promedio a la Tierra: 384,400 km.
+Gravedad: 1.62 m/s².
+Velocidad orbital: 3,683 km/h.
+Superficie
+
+La superficie lunar está cubierta por:
+
+Cráteres
+
+Formados por impactos de meteoritos durante miles de millones de años.
+
+Algunos famosos son:
+
+Tycho
+Copérnico
+Kepler
+Aristarchus
+Mares Lunares
+
+No contienen agua.
+
+Son enormes llanuras de lava solidificada que recibieron ese nombre porque los primeros astrónomos creían que eran océanos.
+
+Ejemplos:
+
+Mar de la Tranquilidad
+Mar de las Lluvias
+Mar de la Serenidad
+Montañas
+
+Algunas alcanzan alturas comparables a las montañas terrestres.
+
+Regolito
+
+Es una capa de polvo extremadamente fina que cubre toda la superficie lunar..</p></section>
+
+<section id="fases" class="section"><h2>Fases Lunares</h2><p>Las fases lunares son cambios aparentes en la iluminación de la Luna observada desde la Tierra.
+
+Luna Nueva
+
+La Luna se encuentra entre la Tierra y el Sol.
+
+No es visible.
+
+Luna Creciente
+
+Comienza a iluminarse una pequeña parte.
+
+Cuarto Creciente
+
+La mitad de la Luna aparece iluminada.
+
+Gibosa Creciente
+
+Más de la mitad es visible.
+
+Luna Llena
+
+La cara visible está completamente iluminada.
+
+Gibosa Menguante
+
+Comienza a disminuir la iluminación.
+
+Cuarto Menguante
+
+Solo se observa media Luna.
+
+Luna Menguante
+
+La parte iluminada continúa reduciéndose.
+
+Importancia histórica
+
+Las fases lunares fueron utilizadas por:
+
+Egipcios
+Mayas
+Chinos
+Griegos
+Romanos
+
+Para elaborar calendarios y planificar actividades agrícolas.</p></section>
+
+<section id="eclipses" class="section"><h2>Eclipses</h2><p>Los eclipses son fenómenos astronómicos causados por alineaciones precisas entre la Tierra, la Luna y el Sol.
+
+Eclipse Solar
+
+Ocurre cuando la Luna bloquea la luz solar.
+
+Tipos
+Total
+
+El Sol queda completamente cubierto.
+
+Parcial
+
+Solo una parte es cubierta.
+
+Anular
+
+La Luna no cubre totalmente el Sol y se forma un "anillo de fuego".
+
+Eclipse Lunar
+
+Sucede cuando la Tierra se interpone entre el Sol y la Luna.
+
+Tipos
+Penumbral
+Parcial
+Total
+Luna de Sangre
+
+Durante un eclipse total lunar, la Luna puede verse roja debido a la dispersión de la luz en la atmósfera terrestre.
+
+Importancia científica
+
+Los eclipses han permitido:
+
+Estudiar la atmósfera solar.
+Medir distancias astronómicas.
+Verificar teorías físicas.</p></section>
+
+<section id="exploracion" class="section">
+<h2>Exploración Espacial</h2>
+<div class="timeline">
+<div>1959 - Primeras sondas Luna.</div>
+<div>1969 - Apolo 11 llega a la superficie.</div>
+<div>1972 - Última misión Apolo.</div>
+<div>2020s - Programa Artemis.</div>
+<div>Futuro - Bases lunares permanentes.</div>
+</div>
+</section>
+
+<section id="misterios" class="section"><h2>Misterios</h2><p>A pesar de décadas de investigación, la Luna sigue guardando numerosos secretos.
+
+La cara oculta
+
+Siempre vemos la misma cara lunar debido al acoplamiento gravitacional.
+
+La cara oculta fue fotografiada por primera vez en 1959.
+
+Mascons
+
+Son enormes concentraciones de masa bajo la superficie lunar.
+
+Alteran la gravedad local.
+
+Túneles de lava
+
+Existen gigantescos túneles subterráneos que podrían utilizarse como refugios para futuras colonias humanas.
+
+Señales extrañas
+
+Durante décadas se reportaron fenómenos llamados:
+
+TLP (Transient Lunar Phenomena)
+
+Destellos y cambios temporales observados en ciertas regiones.
+
+Su origen sigue siendo discutido.</p></section>
+
+<section id="influencia" class="section"><h2>Influencia en la Tierra</h2><p>La Luna afecta directamente la vida en la Tierra.
+
+Mareas
+
+La atracción gravitacional genera:
+
+Marea alta.
+Marea baja.
+
+Sin la Luna las mareas serían mucho más débiles.
+
+Estabilidad terrestre
+
+La Luna estabiliza el eje de rotación terrestre.
+
+Esto ayuda a mantener estaciones relativamente constantes.
+
+Vida marina
+
+Numerosas especies sincronizan:
+
+Desove.
+Migraciones.
+Reproducción.
+
+Con los ciclos lunares.
+
+Duración del día
+
+La Luna ralentiza gradualmente la rotación terrestre.
+
+Hace millones de años un día duraba solo unas pocas horas.</p></section>
+
+<section id="curiosidades" class="section"><h2>Curiosidades</h2><p>Huellas eternas
+
+Las huellas de los astronautas pueden durar millones de años porque no hay viento ni lluvia.
+
+Olor lunar
+
+Los astronautas describieron el polvo lunar como similar al olor de pólvora quemada.
+
+Terremotos lunares
+
+Existen "lunamotos" provocados por tensiones internas y fuerzas gravitacionales.
+
+Alejamiento constante
+
+La Luna se aleja aproximadamente 3.8 cm cada año.
+
+Saltos gigantes
+
+Una persona de 60 kg pesaría solo 10 kg en la Luna.
+
+La Luna más grande del cielo
+
+Cuando ocurre una Superluna puede parecer hasta un 14% más grande.
+
+Temperaturas extremas
+
+La diferencia entre día y noche lunar supera los 300°C.</p></section>
+
+<section id="futuro" class="section"><h2>Futuro de la Luna</h2><p>La Luna será clave para la expansión humana en el espacio.
+
+Programa Artemis
+
+Dirigido por la NASA.
+
+Objetivos:
+
+Regresar astronautas.
+Construir estaciones orbitales.
+Establecer bases permanentes.
+Minería espacial
+
+Los científicos estudian la extracción de:
+
+Hielo.
+Oxígeno.
+Hidrógeno.
+Helio-3.
+
+El Helio-3 podría utilizarse algún día para generar energía mediante fusión nuclear.
+
+Ciudades lunares
+
+Algunos proyectos proponen:
+
+Cúpulas habitables.
+Bases subterráneas.
+Invernaderos espaciales.
+Punto de partida hacia Marte
+
+La baja gravedad lunar permitiría lanzar naves espaciales con menor consumo de combustible.
+
+Turismo espacial
+
+Varias empresas privadas planean ofrecer viajes alrededor de la Luna durante las próximas décadas.
+
+El gran secreto de la Luna
+
+Aunque hemos estudiado la Luna durante siglos y hemos caminado sobre su superficie, aún desconocemos gran parte de su interior, su historia temprana y muchos fenómenos observados en ella. Cada nueva misión revela datos sorprendentes, demostrando que nuestro satélite todavía guarda secretos capaces de cambiar lo que sabemos sobre la Tierra y el Sistema Solar. 🌕✨🚀</p></section>
+
+<script>
+function show(id){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+setInterval(()=>{
+document.getElementById('clock').innerText=new Date().toLocaleString();
+},1000);
+</script>
+</body>
+</html>
